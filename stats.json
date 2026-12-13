@@ -1,8 +1,8 @@
 {
   "assetsByChunkName": {
     "component---src-pages-index-js": [
-      "component---src-pages-index-js-36d01bd75a55da1efc81.js",
-      "component---src-pages-index-js-36d01bd75a55da1efc81.js.map"
+      "component---src-pages-index-js-576425129c72e243b72b.js",
+      "component---src-pages-index-js-576425129c72e243b72b.js.map"
     ],
     "path---products": [
       "path---products-a0e39f21c11f6a62c5ab.js",
@@ -13,12 +13,12 @@
       "path----557518bd178906f8d58a.js.map"
     ],
     "component---src-pages-contact-js": [
-      "component---src-pages-contact-js-246bfca0c1d9df1bce9d.js",
-      "component---src-pages-contact-js-246bfca0c1d9df1bce9d.js.map"
+      "component---src-pages-contact-js-761c8ad6eadc4be91d6e.js",
+      "component---src-pages-contact-js-761c8ad6eadc4be91d6e.js.map"
     ],
     "component---src-layouts-index-js": [
-      "component---src-layouts-index-js-cfd38a3f8ee9086ba38a.js",
-      "component---src-layouts-index-js-cfd38a3f8ee9086ba38a.js.map"
+      "component---src-layouts-index-js-a845a8c4986944b619de.js",
+      "component---src-layouts-index-js-a845a8c4986944b619de.js.map"
     ],
     "path---index": [
       "path---index-a0e39f21c11f6a62c5ab.js",
@@ -29,9 +29,9 @@
       "component---src-pages-404-js-a7f18e1c5d7958b2957e.js.map"
     ],
     "commons": [
-      "commons-8bbf9117e71672cd8565.js",
+      "commons-638af59e5a39e4e4b8b7.js",
       "build-js-styles.css",
-      "commons-8bbf9117e71672cd8565.js.map",
+      "commons-638af59e5a39e4e4b8b7.js.map",
       "build-js-styles.css.map"
     ],
     "path---404-html": [
@@ -43,17 +43,17 @@
       "path---contact-a0e39f21c11f6a62c5ab.js.map"
     ],
     "component---src-pages-contact-confirmation-js": [
-      "component---src-pages-contact-confirmation-js-b3bc9f1b1b135c2a8193.js",
-      "component---src-pages-contact-confirmation-js-b3bc9f1b1b135c2a8193.js.map"
+      "component---src-pages-contact-confirmation-js-b0c7df69dea0a76d07ca.js",
+      "component---src-pages-contact-confirmation-js-b0c7df69dea0a76d07ca.js.map"
     ],
     "path---contact-confirmation": [
       "path---contact-confirmation-a0e39f21c11f6a62c5ab.js",
       "path---contact-confirmation-a0e39f21c11f6a62c5ab.js.map"
     ],
     "app": [
-      "app-d1905aada24b6bee02b4.js",
+      "app-1892fa04744d81117f4c.js",
       "build-js-styles.css",
-      "app-d1905aada24b6bee02b4.js.map",
+      "app-1892fa04744d81117f4c.js.map",
       "build-js-styles.css.map"
     ],
     "component---src-pages-products-js": [
